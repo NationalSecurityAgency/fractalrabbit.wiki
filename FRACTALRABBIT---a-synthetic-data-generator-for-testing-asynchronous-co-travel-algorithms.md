@@ -5,5 +5,5 @@
 ## Implementations
 ### Mathematica implementation (2017)
 ### Python implementation (2017)
-### Java 10 implementation (2019)
+### Java implementation (Current)
 
